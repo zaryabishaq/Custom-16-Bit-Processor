@@ -1,0 +1,3 @@
+# Only needed for the performance graphs; the assembler, simulator
+# and GUI run on the Python 3 standard library alone.
+matplotlib
